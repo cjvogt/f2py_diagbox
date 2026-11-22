@@ -107,8 +107,9 @@ c     used up to August '01
 #elif defined(BERM_BATS_EXT)
 c
 c     extended data set (to 2024), Nov 2026
-c       ws, dc13a, pco2a: placeholder splines extended from the
-c       previous period (BOGUS); they keep the May 2002 harmonics.
+c       ws: placeholder spline extended from the previous period
+c       (BOGUS); it keeps the May 2002 harmonics.
+c       dc13a, pco2a: new splines added Nov 22, 2026
 c     NOTE: each string must close (with '/) before column 72.
 c
       data sdic_spline_file
@@ -124,9 +125,9 @@ c
       data fco2o_spline_file
      $     /'splines/spline_data.fco2Test'/
       data dc13a_spline_file
-     $     /'splines/spline_atmdc13_ljo_bme_to2024BOGUS.out'/
+     $     /'splines/spline_data.d13CaTest'/
       data pco2a_spline_file
-     $     /'splines/spline_atmco2_ljo_bme_to2024BOGUS.out'/
+     $     /'splines/spline_data.CO2aTest'/
       data h_spline_file
      $     /'splines/spline_data.MLDTest'/
       data ws_spline_file
@@ -134,9 +135,11 @@ c
       data dcdz_spline_file
      $     /'splines/spline_data.dcdzTest'/
 c
-c     not updated (dummy spline), same as May 3, 2002 set
+c     dummy kz spline, May 3, 2002 file with the last value
+c       held constant out to 2026
 c
-      data kz_spline_file /'splines/kz_spl_stas_83-99.dat'/
+      data kz_spline_file
+     $     /'splines/kz_spl_stas_83-99.dat'/
 #else
 c
 c     new spline fits, updated May 3, 2002
@@ -592,6 +595,7 @@ c     error handling
 c --------------------------------------------------------------------
 c              
  9900 write(*,*) '--SPLINE: an error occured in spline.'
+      write(*,*) '          variable, time : ',var,' ',time
       error = .true.
       return
       end
