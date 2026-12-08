@@ -10,5 +10,27 @@
 *.so
 *.pdf
 *.pyc
+*.png
+*.csv
+*.ads2
+*.adsn
+*.txt
+*.nc
+*.set1
+*.trend
+
+*.dat
+!**/splines/*.dat
+*.out
+!**/splines/*.out
+
+harmfit_data.*
+harmfit_results*.*
+residuals_data.*
+
+spline_data.*
+!**/splines/spline_data.*
+
+gmeta
 
 .DS_Store
