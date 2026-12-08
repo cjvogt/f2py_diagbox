@@ -131,7 +131,7 @@ c
       data h_spline_file
      $     /'splines/spline_data.MLDTest'/
       data ws_spline_file
-     $     /'splines/ws_ncep_monthly_spline_to2024BOGUS.out'/
+     $     /'splines/spline_data.WindTest'/
       data dcdz_spline_file
      $     /'splines/spline_data.dcdzTest'/
 c

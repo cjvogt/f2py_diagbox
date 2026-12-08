@@ -250,11 +250,12 @@ c
      $                0.764d+0, 1.894d+0, 0.057d+0, -0.279d+0,
      $                0.0d+0,0.0d+0/
 #elif defined(BERM_BATS_EXT)
-c NCEP monthly coefficients 1959 - 2000 (unchanged; spline is BOGUS)
+c wind speed coefficients for the extended run, added Nov 22, 2026
+c   (the ws spline is still BOGUS)
 c
-       data c_ws   /  0.7531d+1,
-     $                0.6781d+0, 0.1967d+1, 0.1809d+0, 0.1424d+0,
-     $               -0.1997d+0,-0.1780d+0/
+       data c_ws   /  0.59933d+1,
+     $                0.15164d+0, 0.13542d+1, 0.32755d-1,-0.21176d+0,
+     $                0.65583d-1,-0.12414d+0/
 #else
 c NCEP coefficients data from 1983-1996
 c
