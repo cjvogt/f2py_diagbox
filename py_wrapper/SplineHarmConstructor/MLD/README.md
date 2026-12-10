@@ -1,6 +1,7 @@
 SplineHarmConstructor - MLD
 
 These are based on the paths and datafiles from my machine.
+Run ./mld_script.x. Below are the commands in that script. Note: This process is currently slow, taking a couple of minutes to process. Note to self to speed up the ctd to adsn routine. 
 
 List of commands to run after loading in a ctd file: 
 
