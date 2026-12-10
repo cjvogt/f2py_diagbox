@@ -4,3 +4,7 @@ python csv_to_adsn_bottle.py S-BATS_Raw.csv
 /home/prafter/Brix-Diag-Box-Plus-ODB/odb_prg/ncar/timeseries/src/./timeseries_data.x < timeseries_inputs/timeseries_d13C.inp
 /home/prafter/Brix-Diag-Box-Plus-ODB/odb_prg/ncar/timeseries/src/./timeseries_data.x < timeseries_inputs/timeseries_sDIC.inp
 /home/prafter/Brix-Diag-Box-Plus-ODB/odb_prg/ncar/timeseries/src/./timeseries_data.x < timeseries_inputs/timeseries_sALK.inp
+/home/prafter/Brix-Diag-Box-Plus-ODB/odb_prg/management/insert_pco2/src/./insert_pco2.x < insert_pco2_inputs/insert_pco2_pco2.inp
+/home/prafter/Brix-Diag-Box-Plus-ODB/odb_prg/management/insert_pco2/src/./insert_pco2.x < insert_pco2_inputs/insert_pco2_fco2.inp
+/home/prafter/Brix-Diag-Box-Plus-ODB/odb_prg/ncar/timeseries/src/./timeseries_data.x < timeseries_inputs/timeseries_pco2.inp
+/home/prafter/Brix-Diag-Box-Plus-ODB/odb_prg/ncar/timeseries/src/./timeseries_data.x < timeseries_inputs/timeseries_fco2.inp
