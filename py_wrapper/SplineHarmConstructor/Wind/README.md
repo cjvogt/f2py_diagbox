@@ -11,7 +11,7 @@ Prior to running the timeseries program, call:
 To avoid error: Segmentation fault (core dumped)
 
 Then, run:
-	/home/prafter/Brix-Diag-Box-Plus-ODB/odb_prg/ncar/timeseries/src/./timeseries_data.x < timeseries_wind_input.txt
+	/home/prafter/Brix-Diag-Box-Plus-ODB/odb_prg/ncar/timeseries/src/./timeseries_data.x < timeseries_wind.inp
 Which will write out all relvant output files with the extension name of the experiment name that is delineated in the input.txt file.
 
 This spline_data output should go into the ws variable in the Interannual Boxmodel in spline.F , and the harm_results should be put in harm_coeff.h for ws as well.
