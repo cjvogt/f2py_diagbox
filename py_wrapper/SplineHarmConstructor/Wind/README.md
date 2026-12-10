@@ -2,7 +2,9 @@ SplineHarmConstructor - Wind
 
 To start, ensure that you have some windspeed data in the .nc file type in these directory on your machine
 
-Then call: 
+Then run ./wind_script.x . The routine is described in detail below.
+
+1st: 
 	python wind_get.py
 Which will write out a .csv and .ads2 filetype for the legacy spline and harmonic routine to work with
 
